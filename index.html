@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1d3e">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="format-detection" content="telephone=no,email=no,address=no">
+<title>给你的生日来信</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='5' width='30' height='22' rx='4' fill='%23d73832'/%3E%3Cpath fill='none' stroke='white' stroke-width='2' d='M3 8L16 18L29 8'/%3E%3C/svg%3E">
+<style id="entry-css">
+@font-face{font-family:Pen;src:url(pen.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#0c1b37;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#f9fbff;-webkit-tap-highlight-color:transparent}
+#night{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;overflow:hidden;height:100vh;height:100svh;min-height:475px}
+#night::before{position:absolute;content:"";inset:0;background:url(street.webp) center bottom/100% 100% no-repeat;z-index:-2}
+#night::after{position:absolute;content:"";inset:0;background:radial-gradient(ellipse 365px 32% at 50% 20%,#091638b3,transparent);z-index:-1}
+#snow{position:absolute;pointer-events:none;inset:0;z-index:-1}
+#snow i{position:absolute;width:4px;height:4px;border-radius:100%;opacity:.74;background:white;animation:snow 14s infinite linear;top:-12px}
+@keyframes snow{0%{transform:translate(0,0)}50%{transform:translate(26px,55vh)}100%{transform:translate(-8px,108vh)}}
+@media(prefers-reduced-motion:reduce){#snow i{animation-play-state:paused}}
+#letterbox{width:min(76vw,328px);display:grid;text-align:center;justify-items:center;position:relative;margin-top:max(env(safe-area-inset-top),7vh);margin-top:max(env(safe-area-inset-top),7svh)}
+h1{margin:0 0 clamp(17px,3.3svh,36px);font:400 clamp(34px,7vh,56px)/1.15 Pen,serif;white-space:nowrap;text-shadow:0 2px 12px #081935;letter-spacing:.02em}
+label{display:flex;width:100%;align-items:center;justify-content:center;background:rgba(250,252,255,.97);border-radius:28px;box-shadow:0 4px 14px #06193a33;height:52px;position:relative}
+label:focus-within{outline:3px solid #ffcf7a;outline-offset:3px}
+label svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+label>svg{position:absolute;left:19px;color:#375371;pointer-events:none}
+input{width:100%;height:100%;border:none;outline:none;font:500 18px/1.2 -apple-system,sans-serif;text-align:center;letter-spacing:.04em;color:#112d4c;padding:0 44px;border-radius:28px;appearance:none;background:none}
+input::placeholder{font-weight:400;font-size:16px;letter-spacing:.09em;color:#526581}
+button{border:none;background:none;font:inherit;cursor:pointer;touch-action:manipulation}
+#eye{position:absolute;right:2px;border-radius:50%;color:#345574;width:48px;height:46px;display:grid;place-items:center}
+#eye[aria-pressed=false] .cross{display:none}
+#enter{display:flex;align-items:center;justify-content:center;gap:10px;background:#d52d2d;color:#fff;padding:0 30px;min-width:62%;height:51px;font:400 23px/1 Pen,"PingFang SC",sans-serif;border-radius:32px;margin-top:16px;box-shadow:0 4px 0 #9b2225,0 9px 18px #0920454a,inset 0 2px 0 #ffffff36;transition:transform .15s}
+#enter svg{width:24px;height:22px}
+#enter:active{transform:translateY(3px)}
+#enter:disabled{cursor:wait}
+#msg{margin:14px 0 0;min-height:24px;max-width:100%;line-height:1.55;font-size:15px;color:white;text-shadow:0 1px 3px #102242}
+#msg:not(:empty){padding:4px 14px;border-radius:16px;background:#0c2142ed}
+@media(max-aspect-ratio:1/1){
+#night::before{background-image:url(post.webp);background-size:100% 71%;mask-image:linear-gradient(transparent 29%,black 35%);-webkit-mask-image:linear-gradient(transparent 29%,black 35%)}
+#night::after{background:linear-gradient(#0b1935,transparent 21%)}
+#night{background:radial-gradient(ellipse 70% 50% at 100% 25%,#2d436b,transparent),#102143}
+#letterbox{margin-top:max(env(safe-area-inset-top),8vh);margin-top:max(env(safe-area-inset-top),8svh);width:min(70vw,310px)}
+h1{font-size:clamp(32px,10.25vw,50px)}
+}
+@media(max-height:700px){#letterbox{margin-top:max(env(safe-area-inset-top),5vh)}h1{margin-bottom:16px;font-size:min(9vw,40px)}#enter,label{height:46px}#enter{margin-top:13px}}
+@media(max-height:550px){#letterbox{margin-top:20px}#night{min-height:380px}h1{font-size:32px;margin-bottom:12px}#night::after{background:linear-gradient(#08132788,transparent 75%)}}
+</style>
+</head>
+<body>
+<main id="night">
+<div id="snow" aria-hidden="true"></div>
+<form id="letterbox" autocomplete="off" method="post">
+<h1>给你的生日来信</h1>
+<label>
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+<input id="key" type="password" placeholder="请输入密码" aria-label="礼物密码" maxlength="64" spellcheck="false" autocomplete="off" autocapitalize="none" autocorrect="off" enterkeyhint="go" required>
+<button type="button" aria-label="显示密码" aria-pressed="false" id="eye"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="cross" d="M3 3 21 21"/></svg></button>
+</label>
+<button id="enter" type="submit"><svg viewBox="0 0 26 22" aria-hidden="true"><rect x="2" y="3" width="22" height="16" rx="3" stroke="white" stroke-width="1.6" fill="none"/><path d="M3 5l10 8 10-8" fill="none" stroke="white" stroke-linejoin="round" stroke-width="1.6"/></svg>拆开来信</button>
+<div id="msg" role="status" aria-live="polite"></div>
+<noscript>请用手机浏览器打开，并允许网页运行 JavaScript。</noscript>
+</form>
+</main>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id),form=$('letterbox'),key=$('key'),enter=$('enter'),msg=$('msg'),eye=$('eye');
+for(let i=0;i<65;i++){
+  const fl=document.createElement('i'),t=7+Math.random()*16,w=1+Math.random()*4;
+  fl.style.cssText='left:'+Math.random()*100+'%;animation-duration:'+t+'s;animation-delay:-'+(t*Math.random())+'s;width:'+w+'px;height:'+w+'px;opacity:'+(Math.random()*.7+.23);
+  $('snow').append(fl);
+}
+eye.onclick=e=>{e.preventDefault();const show=key.type==='password';key.type=show?'text':'password';eye.setAttribute('aria-pressed',String(show));eye.setAttribute('aria-label',show?'隐藏密码':'显示密码')};
+key.oninput=()=>{if(!enter.disabled)msg.textContent=''};
+const un64=s=>Uint8Array.from(atob(s),v=>v.charCodeAt(0)),enc=new TextEncoder(),dec=new TextDecoder(),cache=new Map(),loc={"roll0":"7d19753f4ad16b92.bin","m0":"405068944af21fd1.bin","roll1":"e8f014c9028d0031.bin","m1":"a8094f55a47354aa.bin","roll2":"d211f98a9cdab0f1.bin","m2":"bc8e98efdf124c36.bin","roll3":"37005fcb6d7c958e.bin","m3":"c1e9fe405b516fdd.bin","roll4":"ef5984ba8522721b.bin","m4":"3f5b69f4606a0106.bin","home":"acb15b0e93341165.bin","sky":"7122e17f81e1cdfc.bin","cake":"e73327229bee4ecd.bin","letter":"4b452746130a8f75.bin"};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const decrypt=(secret,bytes,name)=>crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12),additionalData:enc.encode(name)},secret,bytes.slice(12));
+async function get(name,secret){
+  let error;
+  for(let i=0;i<3;i++){
+    const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),35000);
+    try{
+      const r=await fetch('./'+loc[name],{signal:ctrl.signal,credentials:'omit',cache:i?'reload':'default'});
+      if(!r.ok)throw Error('unavailable');
+      return await decrypt(secret,new Uint8Array(await r.arrayBuffer()),name);
+    }catch(e){error=e;if(i<2)await wait(500*(i+1))}finally{clearTimeout(timer)}
+  }
+  throw error
+}
+function start(secret){
+  function data(name){
+    if(!cache.has(name))cache.set(name,get(name,secret).catch(e=>{cache.delete(name);throw e}));
+    return cache.get(name)
+  }
+  const urls={},tracks={},packs={};
+  const blob=(a,type)=>URL.createObjectURL(new Blob([a],{type}));
+  function song(k){
+    if(!tracks[k])tracks[k]=data(k).then(buf=>{cache.delete(k);return urls[k]=blob(buf,'audio/mpeg')}).catch(e=>{delete tracks[k];throw e});
+    return tracks[k]
+  }
+  function album(n){
+    const name='roll'+n;
+    if(!packs[n])packs[n]=data(name).then(buf=>{
+      const b=new Uint8Array(buf),len=new DataView(buf).getUint32(0),rows=JSON.parse(dec.decode(b.subarray(4,4+len)));let j=4+len;
+      const table={};for(const [id,size] of rows){table[id]=blob(b.subarray(j,j+size),'image/webp');j+=size}
+      cache.delete(name);return table;
+    }).catch(e=>{delete packs[n];throw e});
+    return packs[n]
+  }
+  function script(source){const s=document.createElement('script');s.textContent=source;document.head.append(s);s.remove()}
+  const cake=async()=>{if(!window.CAKE){script(dec.decode(await data('cake')));cache.delete('cake')}};
+  return {data,urls,song,album,cake,script,blob}
+}
+const incompatible='当前浏览器暂不支持，请用 Safari 或 Chrome 打开。';
+form.onsubmit=async e=>{
+ e.preventDefault();
+ if(enter.disabled)return;
+ if(!window.crypto?.subtle){msg.textContent=incompatible;return}
+ const pass=key.value.trim().toLowerCase().replace(/[\s-]/g,'');
+ if(!pass){msg.textContent='请输入密码';return}
+ enter.disabled=true;key.readOnly=true;key.blur();msg.textContent='正在拆信…';
+ try{
+   const base=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);
+   const secret=await crypto.subtle.deriveKey({name:'PBKDF2',salt:un64('TlxJdSiObgYfcKeKQ0jD6Q=='),iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+   try {await decrypt(secret,un64('TaxGXvD2Ls/EWpdPAi7aCo5W/1LbimAYHFjyRio/'),'seal')}catch{
+     key.value='';msg.textContent='密码不对，再试一次吧。';return
+   }
+   const gift=start(secret);
+   const page=JSON.parse(dec.decode(await gift.data('letter')));
+   const style=document.createElement('style');style.textContent=page.css;
+   const next=document.createElement('template');next.innerHTML=page.html;
+   const music=gift.song('home').catch(()=>null);
+   await Promise.race([music,wait(1500)]);
+   key.value='';
+   document.getElementById('entry-css').remove();
+   document.head.append(style);
+   document.body.className='locked';
+   document.body.replaceChildren(next.content);
+   window.CONTENT=page.content;window.PHOTOS=page.photos;
+   document.title=page.content.title;
+   window.snowPost=gift;
+   gift.script(page.js);
+   if(!document.getElementById('knock')?.textContent)throw Error('script');
+ }catch(err){
+   if(form.isConnected){msg.textContent='来信加载失败，请检查网络再试一次。'}
+   else{document.body.className='';document.body.innerHTML='<p style="padding:18vh 12vw;font:18px/1.7 sans-serif">页面未能打开。请点右上角菜单，改用手机浏览器打开。</p>'}
+ }finally{enter.disabled=false;key.readOnly=false}
+};
+if(!window.crypto?.subtle)msg.textContent=incompatible;
+})();
+
+</script>
+</body>
+</html>
